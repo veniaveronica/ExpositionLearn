@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="google" content="notranslate">
+  <meta http-equiv="Content-Language" content="en">
+  <title>ExpositionLearn — Learn Exposition Text Easily and Interactively</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234a86e8'/%3E%3Cpath d='M18 28l18-8v24l-18-8v-8z' fill='%23fff'/%3E%3Cpath d='M36 20l10-4v32l-10-4V20z' fill='%23dbeafe'/%3E%3Cpath d='M22 36l4 12h6l-3-12' fill='%23bfdbfe'/%3E%3C/svg%3E">
+  <meta name="description" content="ExpositionLearn is an interactive English learning site about exposition text. Students read the definition, purpose, types and generic structure, study an annotated example, flip vocabulary flashcards with pronunciation audio, and take a 20-question quiz with downloadable score reports.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/quiz.css">
+
+  <!-- Data -->
+  <script defer src="js/data/sections.js"></script>
+  <script defer src="js/data/vocabulary.js"></script>
+  <script defer src="js/data/quiz.js"></script>
+
+  <!-- Modules & Core -->
+  <script defer src="js/modules/pages.js"></script>
+  <script defer src="js/modules/flashcards.js"></script>
+  <script defer src="js/modules/quiz.js"></script>
+  <script defer src="js/core/router.js"></script>
+</head>
+<body translate="no" class="notranslate">
+  <nav>
+    <div class="wrap">
+      <a class="brand" href="#home">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 11v2a2 2 0 0 0 2 2h2l5 4V5L8 9H6a2 2 0 0 0-2 2z" />
+            <path d="M17 8.5a4 4 0 0 1 0 7" />
+            <path d="M19.5 6a7.5 7.5 0 0 1 0 12" />
+          </svg>
+        </span>
+        ExpositionLearn
+      </a>
+      <div class="links" id="links">
+        <a href="#home" data-p="home">Home</a>
+        <a href="#material" data-p="material">Material</a>
+        <a href="#example" data-p="example">Example</a>
+        <a href="#vocabulary" data-p="vocabulary">Vocabulary</a>
+        <a href="#quiz" data-p="quiz">Quiz</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page" id="home"></section>
+    <section class="page" id="material"></section>
+    <section class="page" id="example"></section>
+
+    <section class="page" id="vocabulary">
+      <div class="wrap">
+        <div class="head">
+          <span class="tag">Module 3</span>
+          <h1>Vocabulary for Exposition Text</h1>
+          <p class="mu">Useful words for stating opinions and building arguments. Tap a card to flip it.</p>
+        </div>
+        <div class="vocab-tools">
+          <div class="pg">
+            <span>Cards flipped</span>
+            <div class="bar"><i id="pf"></i></div>
+            <b id="pt">0/16</b>
+          </div>
+          <button class="auto-sound-btn on" id="vocab-auto-sound" type="button" aria-pressed="true">🔊 Auto-sound: On</button>
+        </div>
+        <div class="grid" id="cards"></div>
+        <div class="center mt-lg">
+          <a class="btn" href="#quiz">Continue to Quiz →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page" id="quiz">
+      <div class="wrap narrow">
+        <div class="head">
+          <span class="tag">Module 4</span>
+          <h1>Exposition Text Quiz</h1>
+          <p class="mu">Answer 20 questions. Each correct answer earns 10 points, and a streak earns +5 bonus points.</p>
+        </div>
+        <div class="card" id="qbox"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-col">
+        <strong>ExpositionLearn</strong>
+        <span>Digital Learning Media — English</span>
+      </div>
+      <div class="footer-col right">
+        <span>Topic: Exposition Text</span>
+        <span>Created by <strong>Venia Veronica</strong></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
